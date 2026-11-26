@@ -6,7 +6,7 @@ A single-page landing site for the *everything is designed.* seminar — a fun, 
 
 ## 🌐 Live Site
 
-Hosted via **GitHub Pages** → `https://<username>.github.io/<repo-name>/everything-is-designed.html`
+Hosted via vercel → `https://everythingisdesigned.vercel.app/`
 
 ## 📂 Structure
 
